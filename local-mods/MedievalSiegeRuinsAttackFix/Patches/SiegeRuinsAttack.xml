@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <!-- Scope limited to the two siege ruins. quickTargetable keeps manual attacks available even when MOTS_DeconstructScrap enables deconstruction. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/building</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]</xpath>
+      <value>
+        <building/>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/noRightClickDraftAttack</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/noRightClickDraftAttack</xpath>
+      <value>
+        <noRightClickDraftAttack>false</noRightClickDraftAttack>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]</xpath>
+      <value>
+        <noRightClickDraftAttack>false</noRightClickDraftAttack>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/building/quickTargetable</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/building/quickTargetable</xpath>
+      <value>
+        <quickTargetable>true</quickTargetable>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedBatteringRam"]/building</xpath>
+      <value>
+        <quickTargetable>true</quickTargetable>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/building</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]</xpath>
+      <value>
+        <building/>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/noRightClickDraftAttack</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/noRightClickDraftAttack</xpath>
+      <value>
+        <noRightClickDraftAttack>false</noRightClickDraftAttack>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]</xpath>
+      <value>
+        <noRightClickDraftAttack>false</noRightClickDraftAttack>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/building/quickTargetable</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/building/quickTargetable</xpath>
+      <value>
+        <quickTargetable>true</quickTargetable>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_RuinedSiegeTower"]/building</xpath>
+      <value>
+        <quickTargetable>true</quickTargetable>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SettingsBlock>
+  <ModSettings Class="AutoArm.AutoArmSettings">
+    <modEnabled>true</modEnabled>
+    <onlyAutoEquipFromStorage>true</onlyAutoEquipFromStorage>
+    <autoEquipSidearms>true</autoEquipSidearms>
+    <allowSidearmUpgrades>true</allowSidearmUpgrades>
+    <allowForcedWeaponUpgrades>false</allowForcedWeaponUpgrades>
+    <weaponUpgradeThreshold>1.05</weaponUpgradeThreshold>
+    <disableDuringRaids>true</disableDuringRaids>
+  </ModSettings>
+</SettingsBlock>

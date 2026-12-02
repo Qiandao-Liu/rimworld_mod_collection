@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="TotalFog.FogSettings">
+		<fogFadeSpeed>Slow</fogFadeSpeed>
+		<fogAlpha>Light</fogAlpha>
+		<totalFogTowerShootingAllowed>True</totalFogTowerShootingAllowed>
+		<prisonerGiveVision>True</prisonerGiveVision>
+		<allyGiveVision>True</allyGiveVision>
+		<onlyOutsideColony>True</onlyOutsideColony>
+		<aiSmart>True</aiSmart>
+	</ModSettings>
+</SettingsBlock>

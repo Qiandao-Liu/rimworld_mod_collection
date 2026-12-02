@@ -1,0 +1,579 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Misc/ArchonexusEndCredits"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Misc/ArchonexusEndCredits"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Floating_Points"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Floating_Points"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Low_Planetary_Orbit"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Low_Planetary_Orbit"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Sky_Farmer"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Sky_Farmer"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Wabi_Sabi"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Wabi_Sabi"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Impermanent_Waves"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Relax/Impermanent_Waves"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Combat/Baubles"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Combat/Baubles"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Orbital_Combat/Is_There_Still_Time"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Orbital_Combat/Is_There_Still_Time"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Misc/Odyssey_Credits"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Misc/Odyssey_Credits"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_a"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_a"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_b"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_b"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_c"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_c"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_d"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_d"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_e"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Planetfall/Noodle_Planetfall_e"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/A_New_Day"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/A_New_Day"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_a"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_a"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_b"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_b"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_c"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_c"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_d"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_d"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_e"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_e"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_f"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Starscape/Noodle_Starscape_f"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_b"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_b"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_c"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_c"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_d"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_d"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_e"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Noodles_Mirage/Noodle_Mirage_e"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/I_Like_It_Here"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/I_Like_It_Here"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Cruel_Sunrise"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Cruel_Sunrise"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Terraformer"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Terraformer"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Moving_On"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Moving_On"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Night_And_Day"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Night_And_Day"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Tribal_Assembly"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Tribal_Assembly"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Ice_Shaman"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Ice_Shaman"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Barnstar"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Barnstar"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Ceta"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Ceta"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Alpaca"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Alpaca"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Jovian_Cycle"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Jovian_Cycle"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Rough_Trail"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Rough_Trail"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Moon_Harvest"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Moon_Harvest"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Space_Junk"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Space_Junk"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/These_Lands"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/These_Lands"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Gathering_In"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Gathering_In"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Seasons_Turn"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Seasons_Turn"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/What_Gravity"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/What_Gravity"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Traces"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Traces"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Entry/Entry_Ambience_Full"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Entry/Entry_Ambience_Full"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_Amen_MainMenu</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Misc/End_Credits_Song"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Misc/End_Credits_Song"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Here_It_Comes"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Here_It_Comes"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Close_The_Gates"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Close_The_Gates"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Riding_Out"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Riding_Out"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Dont_Freeze_Up"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Dont_Freeze_Up"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Chaos_Bringer"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Chaos_Bringer"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Alignment"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Alignment"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Architect"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Architect"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Believe"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Believe"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Block_Universe"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Block_Universe"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Detatched_Viewpoint"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Detatched_Viewpoint"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Fealty"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Fealty"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Information_Entropy"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Information_Entropy"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Meditate"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Meditate"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Mind_Map"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Mind_Map"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/On_The_Surface"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/On_The_Surface"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/String_Theory"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/String_Theory"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Relax/Succession"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Relax/Succession"] /clipPath</xpath>
+      <value>
+        <clipPath>MED_EuroStratSummer1</clipPath>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SongDef[clipPath="Songs/Tension/Baselius"] /clipPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SongDef[clipPath="Songs/Tension/Baselius"] /clipPath</xpath>
+      <value>
+        <clipPath>MED2_WarOfKings</clipPath>
+      </value>
+    </match>
+  </Operation>
+</Patch>

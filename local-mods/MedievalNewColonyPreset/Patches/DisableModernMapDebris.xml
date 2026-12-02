@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Keep simple stone/wood ruins, but stop vanilla and DLC industrial debris from being scattered. -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/MapGeneratorDef[@Name="MapCommonBase"]/genSteps/li[text()="ScatterRoadDebris" or text()="ScatterCaveDebris" or text()="AncientUtilityBuilding" or text()="MechanoidRemains" or text()="AncientTurret" or text()="AncientMechs" or text()="AncientLandingPad" or text()="AncientFences" or text()="AncientPipelineSection" or text()="AncientJunkClusters" or text()="AncientPollutionJunk"]</xpath>
+  </Operation>
+</Patch>

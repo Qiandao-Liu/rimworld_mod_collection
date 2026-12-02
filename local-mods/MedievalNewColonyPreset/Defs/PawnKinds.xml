@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef Abstract="True" Name="Local_BattleBrother_Base" ParentName="BasePlayerPawnKind">
+    <race>Human</race>
+    <defaultFactionDef>DankPyon_PlayerKingdom</defaultFactionDef>
+    <combatPower>90</combatPower>
+    <isFighter>true</isFighter>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <techHediffsChance>0</techHediffsChance>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <minGenerationAge>24</minGenerationAge>
+    <maxGenerationAge>36</maxGenerationAge>
+    <generateInitialNonFamilyRelations>false</generateInitialNonFamilyRelations>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <itemQuality>Excellent</itemQuality>
+    <forceWeaponQuality>Excellent</forceWeaponQuality>
+    <forceNormalGearQuality>false</forceNormalGearQuality>
+    <weaponMoney>2000~2000</weaponMoney>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="Local_BattleBrother_Base">
+    <defName>Local_BattleBrother_Commander</defName>
+    <label>战团队长</label>
+    <weaponTags><li>DankPyon_NobleSword</li></weaponTags>
+    <apparelRequired>
+      <li>DankPyon_Apparel_FullPlate</li>
+      <li>DankPyon_Headgear_Armet</li>
+      <li>DankPyon_Footwear_BootsPlate</li>
+      <li>DankPyon_Handwear_GlovesPlate</li>
+    </apparelRequired>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="Local_BattleBrother_Base">
+    <defName>Local_BattleBrother_Vanguard</defName>
+    <label>战团前锋</label>
+    <weaponTags><li>DankPyon_Greatsword</li></weaponTags>
+    <apparelRequired>
+      <li>DankPyon_Apparel_FullPlate</li>
+      <li>DankPyon_Headgear_ClosedBascinetHelmet</li>
+      <li>DankPyon_Footwear_BootsPlate</li>
+      <li>DankPyon_Handwear_GlovesPlate</li>
+    </apparelRequired>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="Local_BattleBrother_Base">
+    <defName>Local_BattleBrother_Ranger</defName>
+    <label>战团游骑手</label>
+    <weaponTags><li>DankPyon_Crossbow</li></weaponTags>
+    <apparelRequired>
+      <li>DankPyon_Apparel_Brigandine</li>
+      <li>DankPyon_Headgear_ChainNasalHelmet</li>
+      <li>DankPyon_Footwear_BootsSplinted</li>
+      <li>DankPyon_Handwear_GlovesSplinted</li>
+    </apparelRequired>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="Local_BattleBrother_Base">
+    <defName>Local_BattleBrother_Smith</defName>
+    <label>战团军械匠</label>
+    <weaponTags><li>DankPyon_Warhammer</li></weaponTags>
+    <apparelRequired>
+      <li>DankPyon_Apparel_Brigandine</li>
+      <li>DankPyon_Headgear_ChainKettleHelmet</li>
+      <li>DankPyon_Footwear_BootsSplinted</li>
+      <li>DankPyon_Handwear_GlovesSplinted</li>
+    </apparelRequired>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="Local_BattleBrother_Base">
+    <defName>Local_BattleBrother_Medic</defName>
+    <label>战团军医</label>
+    <weaponTags><li>DankPyon_FightingSpear</li></weaponTags>
+    <apparelRequired>
+      <li>DankPyon_Apparel_Hauberk</li>
+      <li>DankPyon_Headgear_ChainCoifClosed</li>
+      <li>DankPyon_Footwear_BootsSplinted</li>
+      <li>DankPyon_Handwear_GlovesSplinted</li>
+    </apparelRequired>
+  </PawnKindDef>
+</Defs>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="DamagePatch.Settings">
+		<IfCheckSlave>True</IfCheckSlave>
+		<IfCheckIsSlave>True</IfCheckIsSlave>
+	</ModSettings>
+</SettingsBlock>

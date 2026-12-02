@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>中世纪攻城残骸攻击修复</name>
+  <author>Local configuration</author>
+  <packageId>local.medieval.siegeruins.attackfix</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>dankpyon.medieval.overhaul</packageId>
+      <displayName>Medieval Overhaul</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3219596926</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>dankpyon.medieval.overhaul</li>
+    <li>accurex.medievaloverhaul.stuff</li>
+  </loadAfter>
+  <description>恢复征召殖民者对远古攻城锤、攻城塔残骸的右键攻击。兼容残骸可拆解选项，保留生命值、通行、拆解和摧毁掉落。</description>
+</ModMetaData>

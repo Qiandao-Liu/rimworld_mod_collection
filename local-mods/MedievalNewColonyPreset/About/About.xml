@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>中世纪新殖民地预设</name>
+  <author>Local</author>
+  <packageId>local.medieval.newcolony.preset</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>为当前中世纪模组列表提供三人拓荒和五人战场兄弟两个开局，并过滤地图中的工业/太空时代遗迹及人工地面。五人征服开局保留原版毁坏城堡，固定姓名、职业、技能、热情与特性，并携带五只座狼、两头驮驴和五个睡袋。</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>DankPyon.Medieval.Overhaul</packageId>
+      <displayName>Medieval Overhaul</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3219596926</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>m00nl1ght.WorldTechLevel</packageId>
+      <displayName>World Tech Level</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3414187030</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>MemeGoddess.GiddyUp</packageId>
+      <displayName>Giddy-Up 2 - Continued</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3674332861</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>DankPyon.Medieval.Overhaul</li>
+    <li>m00nl1ght.WorldTechLevel</li>
+    <li>MemeGoddess.GiddyUp</li>
+  </loadAfter>
+</ModMetaData>

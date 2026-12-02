@@ -1,0 +1,16 @@
+.DS_Store
+*.log
+*.rws
+*.rws.old
+
+/archive/
+/docs/
+/mod-manager/
+/profiles/
+/reports/
+/*.app/
+/*.command
+
+/local-mods/**/Source/bin/
+/local-mods/**/Source/obj/
+/local-mods/**/*.pdb

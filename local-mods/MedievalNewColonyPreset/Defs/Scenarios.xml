@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>Local_MedievalThreeSettlers</defName>
+    <label>三人中世纪开局</label>
+    <description>三位拓荒者带着弓、斧、草药和基础物资出发，建立自己的中世纪家园。世界科技上限默认为中世纪。</description>
+    <scenario>
+      <summary>三人开局；中世纪科技上限；保留中世纪研究。</summary>
+      <playerFaction><def>PlayerFaction</def><factionDef>DankPyon_PlayerKingdom</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>Standing</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>500</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_MealRations</thingDef><count>50</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineHerbal</thingDef><count>20</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_Coal</thingDef><count>50</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_ComponentBasic</thingDef><count>30</count></li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart"><def>ScatterThingsNearPlayerStart</def><thingDef>DankPyon_IronIngot</thingDef><count>450</count></li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart"><def>ScatterThingsNearPlayerStart</def><thingDef>WoodLog</thingDef><count>300</count></li>
+        <li Class="ScenPart_GameStartDialog"><def>GameStartDialog</def><textKey>DankPyon_GameStart_TavernStart</textKey><closeSound>GameStartSting</closeSound></li>
+        <li Class="WorldTechLevel.ScenPart_WorldTechLevel"><def>WorldTechLevel</def><defaultWorldTechLevel>Medieval</defaultWorldTechLevel></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>Local_FiveBattleBrothersConquest</defName>
+    <label>五人战场兄弟：征服者</label>
+    <description>五名没有亲属关系的老战友结束了佣兵生涯，带着优秀的中世纪装备、五只座狼、两头驮驴和行军物资，在一座毁坏的城堡旁建立根据地。先修复城堡、发展生产与补给，再骑乘座狼远征并征服其他文明的定居点。\n\n五人固定为队长、前锋、游骑手、军械匠和军医；全员健康，每人恰好拥有两个双火、两个单火、两个优质特性和一个普通特性。</description>
+    <scenario>
+      <summary>五名精锐战友从毁坏的城堡起家；五只座狼、两头驮驴、五个睡袋。</summary>
+      <playerFaction><def>PlayerFaction</def><factionDef>DankPyon_PlayerKingdom</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+          <def>ConfigurePawnsKindDefs</def>
+          <pawnChoiceCount>5</pawnChoiceCount>
+          <kindCounts>
+            <li><kindDef>Local_BattleBrother_Commander</kindDef><count>1</count><requiredAtStart>true</requiredAtStart></li>
+            <li><kindDef>Local_BattleBrother_Vanguard</kindDef><count>1</count><requiredAtStart>true</requiredAtStart></li>
+            <li><kindDef>Local_BattleBrother_Ranger</kindDef><count>1</count><requiredAtStart>true</requiredAtStart></li>
+            <li><kindDef>Local_BattleBrother_Smith</kindDef><count>1</count><requiredAtStart>true</requiredAtStart></li>
+            <li><kindDef>Local_BattleBrother_Medic</kindDef><count>1</count><requiredAtStart>true</requiredAtStart></li>
+          </kindCounts>
+        </li>
+        <li Class="VEF.Planet.ScenPart_ArriveAtEdge">
+          <def>VFEC_PlayerPawnsArriveMethodEdge</def>
+          <location>(48, 0, 0)</location>
+        </li>
+        <li Class="KCSG.ScenPart_AddStartingStructure">
+          <def>VFEC_AddStartingStructure</def>
+          <structureLabel>一座毁坏的城堡</structureLabel>
+          <nearMapCenter>True</nearMapCenter>
+          <chooseFrom>
+            <li>DankPyon_StartingCastle</li>
+          </chooseFrom>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>600</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_MealRations</thingDef><count>80</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineHerbal</thingDef><count>30</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Meat_Muffalo</thingDef><count>200</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Bedroll</thingDef><stuff>Leather_Plain</stuff><count>5</count></li>
+        <li Class="ScenPart_StartingAnimal"><def>StartingAnimal</def><animalKind>Warg</animalKind><count>5</count><bondToRandomPlayerPawnChance>1.0</bondToRandomPlayerPawnChance></li>
+        <li Class="ScenPart_StartingAnimal"><def>StartingAnimal</def><animalKind>Donkey</animalKind><count>2</count><bondToRandomPlayerPawnChance>0</bondToRandomPlayerPawnChance></li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart"><def>ScatterThingsNearPlayerStart</def><thingDef>DankPyon_IronIngot</thingDef><count>350</count></li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart"><def>ScatterThingsNearPlayerStart</def><thingDef>WoodLog</thingDef><count>350</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_Coal</thingDef><count>80</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>DankPyon_ComponentBasic</thingDef><count>25</count></li>
+        <li Class="ScenPart_GameStartDialog"><def>GameStartDialog</def><text>五名战友曾在同一面旗帜下出生入死，却没有任何血缘牵绊。如今你们带着座狼与精良装备来到一座毁坏的城堡。修复它，把它建成能供养远征军的首都，然后让周围的王国认识你们的新旗帜。</text><closeSound>GameStartSting</closeSound></li>
+        <li Class="WorldTechLevel.ScenPart_WorldTechLevel"><def>WorldTechLevel</def><defaultWorldTechLevel>Medieval</defaultWorldTechLevel></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

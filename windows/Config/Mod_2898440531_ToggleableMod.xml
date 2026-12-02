@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="MedievalOverhaulToggleableStuff.ToggleableModSettings">
+		<enabledSettings>
+			<li>MOTS_LoadingCart</li>
+			<li>MOTS_DeconstructScrap</li>
+			<li>MOTS_FireMask</li>
+			<li>MOTS_BetterVents</li>
+			<li>MOTS_Door_Mat</li>
+			<li>MOTS_Doormats</li>
+		</enabledSettings>
+		<knownSettings>
+			<li>MOTS_RemoveSchematics</li>
+			<li>MOTS_LoadingCart</li>
+			<li>MOTS_DeconstructScrap</li>
+			<li>MOTS_FlickFireplace</li>
+			<li>MOTS_FireMask</li>
+			<li>MOTS_Thermostat</li>
+			<li>MOTS_BetterVents</li>
+			<li>MOTS_Door_Mat</li>
+			<li>MOTS_Doormats</li>
+		</knownSettings>
+		<MOTS_newsVersion>1</MOTS_newsVersion>
+	</ModSettings>
+</SettingsBlock>

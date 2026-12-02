@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Medieval Music - Local DLC Completion</name>
+  <author>Local configuration</author>
+  <packageId>local.medieval.music.completion</packageId>
+  <description>Replaces surviving base-game and DLC music clips with medieval tracks while preserving song references.</description>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>augustus.medtweurost</packageId>
+      <displayName>Medieval Total War - European Soundtrack</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2892932713</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>sugarshow.medievalmusic</li>
+    <li>augustus.medtweurost</li>
+    <li>godlyannihilator.novanillamusic</li>
+  </loadAfter>
+</ModMetaData>

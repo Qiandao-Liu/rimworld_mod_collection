@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LocalMedievalNewColonyPreset</AssemblyName>
+    <RootNamespace>LocalMedievalNewColonyPreset</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>../Assemblies/</OutputPath>
+    <SteamAppsDir Condition="'$(SteamAppsDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps</SteamAppsDir>
+    <RimWorldManagedDir Condition="'$(RimWorldManagedDir)' == ''">$(SteamAppsDir)/common/RimWorld/RimWorld.app/Contents/MacOS</RimWorldManagedDir>
+    <HarmonyAssembliesDir Condition="'$(HarmonyAssembliesDir)' == ''">$(SteamAppsDir)/workshop/content/294100/2009463077/1.7/Assemblies</HarmonyAssembliesDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldManagedDir)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldManagedDir)/UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyAssembliesDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
